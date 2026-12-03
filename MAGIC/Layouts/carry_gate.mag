@@ -1,0 +1,115 @@
+magic
+tech scmos
+timestamp 1795952677
+<< checkpaint >>
+rect -34 289 250 394
+rect -41 133 250 289
+rect -61 110 250 133
+rect -61 -34 214 110
+rect -61 -73 185 -34
+<< m4contact >>
+rect 45 189 51 195
+rect 69 189 75 195
+rect 93 189 99 195
+rect 117 189 123 195
+rect 141 189 147 195
+rect 45 33 51 39
+rect 69 33 75 39
+rect 93 33 99 39
+rect 117 33 123 39
+<< metal4 >>
+rect 45 195 51 212
+rect 69 195 75 232
+rect 93 195 99 252
+rect 117 195 123 212
+rect 141 195 147 232
+rect 45 39 51 56
+rect 69 39 75 76
+rect 93 39 99 56
+rect 117 39 123 76
+<< m5contact >>
+rect 92 252 100 260
+rect 68 232 76 240
+rect 44 212 52 220
+rect 140 232 148 240
+rect 116 212 124 220
+rect 68 76 76 84
+rect 116 76 124 84
+rect 44 56 52 64
+rect 92 56 100 64
+<< metal5 >>
+rect 90 260 106 262
+rect 90 252 92 260
+rect 100 252 106 260
+rect 90 250 106 252
+rect 58 240 78 242
+rect 58 232 68 240
+rect 76 232 78 240
+rect 58 230 78 232
+rect 98 240 150 242
+rect 98 232 140 240
+rect 148 232 150 240
+rect 98 230 150 232
+rect 38 220 54 222
+rect 38 212 44 220
+rect 52 212 54 220
+rect 38 210 54 212
+rect 78 220 126 222
+rect 78 212 116 220
+rect 124 212 126 220
+rect 78 210 126 212
+rect 58 84 78 86
+rect 58 76 68 84
+rect 76 76 78 84
+rect 58 74 78 76
+rect 98 84 126 86
+rect 98 76 116 84
+rect 124 76 126 84
+rect 98 74 126 76
+rect 18 64 54 66
+rect 18 56 44 64
+rect 52 56 54 64
+rect 18 54 54 56
+rect 78 64 102 66
+rect 78 56 92 64
+rect 100 56 102 64
+rect 78 54 102 56
+<< m6contact >>
+rect 106 250 118 262
+rect 46 230 58 242
+rect 86 230 98 242
+rect 26 210 38 222
+rect 66 210 78 222
+rect 46 74 58 86
+rect 86 74 98 86
+rect 6 54 18 66
+rect 66 54 78 66
+<< metal6 >>
+rect 6 -6 18 54
+rect 26 -6 38 210
+rect 46 86 58 230
+rect 66 66 78 210
+rect 66 -6 78 54
+rect 86 86 98 230
+rect 86 -6 98 74
+rect 106 -6 118 250
+use and2  xa
+timestamp 1795952157
+transform 1 0 24 0 1 192
+box 9 -15 159 135
+use inv  xi
+timestamp 1795952154
+transform 1 0 24 0 1 36
+box 9 -3 123 135
+<< labels >>
+rlabel metal6 10 -2 14 2 0 mode
+port 2 nsew
+rlabel metal6 70 -2 74 2 0 vdd
+port 4 nsew
+rlabel metal6 90 -2 94 2 0 vss
+port 5 nsew
+rlabel metal6 30 -2 34 2 0 c4_raw
+port 1 nsew
+rlabel metal6 110 -2 114 2 0 c4_gated
+port 3 nsew
+<< end >>
